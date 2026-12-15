@@ -1,0 +1,21 @@
+# Dependencies
+**/node_modules/
+
+# Environment files
+**/.env*
+!**/.env.example
+!**/.env.local.example
+
+# Generated output
+**/.next/
+**/out/
+**/dist/
+**/build/
+**/coverage/
+**/*.tsbuildinfo
+
+# Local tooling
+.vscode/
+.qodo/
+.DS_Store
+**/*.log
